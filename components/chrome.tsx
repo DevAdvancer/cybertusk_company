@@ -13,7 +13,7 @@ export function Brand() {
   return (
     <Link href="/" className="brand" aria-label="CYBERTUSK IT Consultants home">
       <img src="/brand/cybertusk-mark.svg" alt="" width="42" height="42" />
-      <span className="brand-wordmark">CYBERTUSK<small>IT CONSULTANTS</small></span>
+      <span className="brand-wordmark">CYBER<span>TUSK</span><small>IT CONSULTANTS</small></span>
     </Link>
   );
 }
@@ -74,7 +74,7 @@ export function Footer() {
           </nav>
           <nav aria-labelledby="footer-project-title">
             <h2 id="footer-project-title">Your next project</h2>
-            <Link href="/contact/">Prepare a project brief</Link>
+            <Link href="/contact/">Send a project inquiry</Link>
             <Link href="/contact/#brief-info">About the project form</Link>
             {company.contactEmail && <a href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a>}
           </nav>

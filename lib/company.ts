@@ -163,5 +163,5 @@ export const pages = [
   servicesOverview,
   ...servicePages,
   approachPage,
-  { path: "/contact/", title: "Start a project", description: "Prepare a project brief for a software development, IT consulting or systems integration project." },
+  { path: "/contact/", title: "Start a project", description: "Send a project inquiry for a software development, IT consulting or systems integration project." },
 ];

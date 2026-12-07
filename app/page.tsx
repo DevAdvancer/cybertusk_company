@@ -40,18 +40,16 @@ export default function Home() {
             <h1 id="hero-title"><span>Build software.</span> <em>Connect systems.</em></h1>
             <p className="hero-copy">For the work your business needs to get done. CYBERTUSK builds custom applications, connects existing tools and helps you plan the next technology decision.</p>
             <div className="hero-actions">
-              <Link href="/contact/" className="button button-lime">Start a project <ArrowUpRight aria-hidden size={19} /></Link>
+              <Link href="/contact/" className="button button-cyan">Start a project <ArrowUpRight aria-hidden size={19} /></Link>
               <Link href="/services/" className="button button-outline">Explore services <ArrowRight aria-hidden size={17} /></Link>
             </div>
             <p className="hero-location"><MapPin aria-hidden size={16} /> Based in Dubai, United Arab Emirates</p>
           </div>
           <div className="hero-visual" aria-hidden="true">
             <img
-              src="/engineering-1200.webp"
-              srcSet="/engineering-640.webp 640w, /engineering-1200.webp 1200w"
-              sizes="(max-width: 740px) calc(100vw - 40px), (max-width: 1350px) 50vw, 680px"
-              width={1200}
-              height={900}
+              src="/brand/cybertusk-mark.svg"
+              width={512}
+              height={512}
               fetchPriority="high"
               alt=""
             />

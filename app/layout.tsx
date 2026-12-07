@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "@fontsource-variable/bricolage-grotesque";
 import "@fontsource-variable/geist";
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
   icons: [{ url: "/brand/cybertusk-mark.svg", type: "image/svg+xml", sizes: "any" }],
   robots: { index: company.isIndexable, follow: true },
 };
+
+export const viewport: Viewport = { themeColor: "#102D72" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

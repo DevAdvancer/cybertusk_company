@@ -9,7 +9,7 @@ export function ProjectCta() {
           <h2 id="project-cta-title">Start with the problem you want to solve.</h2>
           <p>Tell us what’s working, what’s getting in the way and where you want to go.</p>
         </div>
-        <Link href="/contact/" className="button button-lime">Discuss your project <ArrowUpRight aria-hidden size={19} /></Link>
+        <Link href="/contact/" className="button button-cyan">Discuss your project <ArrowUpRight aria-hidden size={19} /></Link>
       </div>
     </section>
   );

@@ -97,7 +97,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
             <h2 id="start-title">A starting point for your project</h2>
             <p>{service.startingPoint}</p>
           </div>
-          <Link href={`/contact/?service=${service.slug}`} className="button button-lime">Prepare a brief <ArrowUpRight aria-hidden size={19} /></Link>
+          <Link href={`/contact/?service=${service.slug}`} className="button button-cyan">Send an inquiry <ArrowUpRight aria-hidden size={19} /></Link>
         </div>
       </section>
     </>
