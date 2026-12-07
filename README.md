@@ -36,11 +36,11 @@ The site includes a services overview, three service detail pages and a delivery
 
 ## Contact inquiries
 
-The contact form posts to `/api/cybertusk-contact/` in the shared `admin-dashboard` app. That route uses the same MongoDB submissions collection as Neural Mesh Tech and records the source as **CYBERTUSK IT Consultants**. The existing dashboard displays incoming inquiries under that company heading.
+The contact form posts to `/api/cybertusk-contact` in the shared `admin-dashboard` app. That route uses the same MongoDB submissions collection as Neural Mesh Tech and records the source as **CYBERTUSK IT Consultants**. The existing dashboard displays incoming inquiries under that company heading.
 
-Deploy the receiver on the shared dashboard first. Set `NEXT_PUBLIC_CONTACT_API_URL` to its full URL in the CyberTusk build environment and rebuild. The dashboard accepts the existing CyberTusk Sites origin and can allow additional exact origins through `CYBERTUSK_CONTACT_ORIGINS`.
+Deploy the receiver on the shared dashboard first. Set `NEXT_PUBLIC_CONTACT_API_URL` to its full URL in the CyberTusk build environment and rebuild. The dashboard accepts the CyberTusk Vercel and Sites origins and can allow additional exact origins through `CYBERTUSK_CONTACT_ORIGINS`.
 
-For local development with the dashboard on port 3001, set `NEXT_PUBLIC_CONTACT_API_URL=http://localhost:3001/api/cybertusk-contact/` in CyberTusk's `.env.local`. The receiving app allows localhost in development. For a local submission test, run the dashboard with a test MongoDB database.
+For local development with the dashboard on port 3001, set `NEXT_PUBLIC_CONTACT_API_URL=http://localhost:3001/api/cybertusk-contact` in CyberTusk's `.env.local`. The receiving app allows localhost in development. For a local submission test, run the dashboard with a test MongoDB database.
 
 ## Update the site
 

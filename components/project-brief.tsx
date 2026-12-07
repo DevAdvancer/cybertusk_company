@@ -2,7 +2,7 @@
 
 import { type FormEvent, useEffect, useRef, useState } from "react";
 import { Check } from "lucide-react";
-const endpoint = process.env.NEXT_PUBLIC_CONTACT_API_URL;
+const endpoint = process.env.NEXT_PUBLIC_CONTACT_API_URL?.trim().replace(/\/+$/, "");
 const inquiryTimelines = [
   "Open to discussion",
   "Within 1–3 months",
