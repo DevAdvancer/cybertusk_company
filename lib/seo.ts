@@ -15,13 +15,13 @@ export function pageMetadata(path: string, title: string, description: string): 
       type: "website",
       siteName: company.name,
       locale: "en_AE",
-      images: [{ url: absoluteUrl("/social.jpg"), width: 1200, height: 630, alt: "CYBERTUSK IT Consultants — Dubai, UAE" }],
+      images: [{ url: absoluteUrl("/brand/cybertusk-logo.png"), width: 1254, height: 1254, alt: "CYBERTUSK IT Consultants logo" }],
     },
     twitter: {
-      card: "summary_large_image",
+      card: "summary",
       title: path === "/" ? title : `${title} | CYBERTUSK`,
       description,
-      images: [absoluteUrl("/social.jpg")],
+      images: [absoluteUrl("/brand/cybertusk-logo.png")],
     },
   };
 }
@@ -36,9 +36,9 @@ export const organization = {
   foundingDate: company.founded,
   logo: {
     "@type": "ImageObject",
-    url: absoluteUrl("/brand/cybertusk-mark.svg"),
-    width: 512,
-    height: 512,
+    url: absoluteUrl("/brand/cybertusk-logo.png"),
+    width: 1254,
+    height: 1254,
   },
   address: {
     "@type": "PostalAddress",

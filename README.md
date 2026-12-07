@@ -46,5 +46,5 @@ For local development with the dashboard on port 3001, set `NEXT_PUBLIC_CONTACT_
 
 Company details, services and FAQs are in `lib/company.ts`. Metadata and structured data are in `lib/seo.ts`.
 
-The site palette is defined in `app/globals.css`. The homepage, header, footer, services diagram and favicon share the elephant and power-chip mark at `public/brand/cybertusk-mark.svg`. The social preview is at `public/social.jpg`.
+The site palette is defined in `app/globals.css`. The homepage, header, footer, services diagram and favicon use the supplied `public/brand/cybertusk-logo.svg`. Social previews and organization metadata use the supplied `public/brand/cybertusk-logo.png`.
 
