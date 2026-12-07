@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: { default: company.name, template: "%s | CYBERTUSK" },
   description: company.description,
   applicationName: company.name,
-  icons: [{ url: "/brand/cybertusk-logo.svg", type: "image/svg+xml", sizes: "any" }],
+  icons: [{ url: "/brand/cybertusk-symbol.svg", type: "image/svg+xml", sizes: "any" }],
   robots: { index: company.isIndexable, follow: true },
 };
 

@@ -47,9 +47,9 @@ export default function Home() {
           </div>
           <div className="hero-visual" aria-hidden="true">
             <img
-              src="/brand/cybertusk-logo.svg"
-              width={1254}
-              height={1254}
+              src="/brand/cybertusk-symbol.svg"
+              width={802}
+              height={802}
               fetchPriority="high"
               alt=""
             />

@@ -12,7 +12,8 @@ const navigation = [
 export function Brand() {
   return (
     <Link href="/" className="brand" aria-label="CYBERTUSK IT Consultants home">
-      <img src="/brand/cybertusk-logo.svg" alt="" width="112" height="112" />
+      <img src="/brand/cybertusk-symbol.svg" alt="" width="42" height="42" />
+      <span className="brand-wordmark">CYBER<span>TUSK</span><small>IT CONSULTANTS</small></span>
     </Link>
   );
 }

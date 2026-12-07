@@ -8,7 +8,7 @@ export function ServiceDiagram() {
           <span className="diagram-branch"><span /></span>
         </div>
         <div className="diagram-core">
-          <img src="/brand/cybertusk-logo.svg" alt="" width="120" height="120" />
+          <img src="/brand/cybertusk-symbol.svg" alt="" width="100" height="100" />
         </div>
         <span className="diagram-output"><span /></span>
       </div>
